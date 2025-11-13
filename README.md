@@ -23,7 +23,6 @@ Stage 2 — Cookie Respawn Survey
 
 Performs two visits (before and after clearing cookies/localStorage) to detect whether tracking identifiers respawn.
 
-## Run
 ```bash
 MAX_CONCURRENCY=3 python3 crawler/crawl.py
 python3 analysis/diff.py > data/respawn_summary.json
