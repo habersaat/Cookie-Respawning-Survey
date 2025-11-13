@@ -1,0 +1,41 @@
+\frenchspacing
+\documentclass[letterpaper,twocolumn,10pt]{article}
+\usepackage[twoside=true, head=13pt,
+     paperwidth=8.5in, paperheight=11in,
+     includeheadfoot=false, columnsep=2pc,
+     top=1in, bottom=1in, inner=0.75in, outer=0.75in,
+     marginparwidth=2pc,heightrounded]{geometry}
+
+\usepackage{graphicx}
+\usepackage[tt=false, type1=true]{libertine}
+\usepackage{mathptmx}
+\usepackage{amssymb}
+\usepackage[varqu]{zi4}
+\usepackage[T1]{fontenc}
+\usepackage{enumitem}
+% Make caption font different from other fonts
+\usepackage[font={footnotesize},labelfont={footnotesize,bf},textfont={footnotesize,it}]{caption}
+\interfootnotelinepenalty=10000
+
+% This is for the template.
+\usepackage{lipsum}
+
+\title{A NINeS Submission}
+\author{Paper \#XXX}
+\date{}
+
+\begin{document}
+\pagestyle{plain}
+\maketitle
+\begin{abstract}
+  New Ideas on networks are cool.
+\end{abstract}
+\section{Introduction}
+\lipsum[1-5]
+\newpage
+\bibliographystyle{plain}
+\bibliography{bibs}
+\clearpage
+\appendix
+\section{Supplementary Material}
+\end{document}

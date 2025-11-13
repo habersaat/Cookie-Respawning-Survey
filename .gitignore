@@ -1,0 +1,34 @@
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.pyo
+*.pyd
+.env
+env/
+venv/
+.venv/
+ENV/
+*.egg-info/
+.eggs/
+playwright/.cache/
+playwright-report/
+test-results/
+*.log
+*.tmp
+*.swp
+*.swo
+.DS_Store
+.vscode/
+
+# Crawl data / raw scraped data
+data/runs/
+data/screens/
+data/plots/
+data/*.json
+data/*.csv
+data/*.txt
+
+# But keep seed lists tracked
+!data/seeds.txt
+!data/scan_seeds.txt
